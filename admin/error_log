@@ -1,0 +1,128 @@
+[05-Jan-2026 20:24:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'aioaomjk_elinktech'@'localhost' to database 'db_kori_agung' in /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php:7
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php(7): mysqli_connect()
+#1 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php(3): include('/home/aioaomjk/...')
+#2 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php on line 7
+[05-Jan-2026 20:28:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'aioaomjk_elinktech'@'localhost' to database 'db_kori_agung' in /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php:7
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php(7): mysqli_connect()
+#1 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php(3): include('/home/aioaomjk/...')
+#2 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php on line 7
+[05-Jan-2026 20:28:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'aioaomjk_elinktech'@'localhost' to database 'db_kori_agung' in /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php:7
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php(7): mysqli_connect()
+#1 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php(3): include('/home/aioaomjk/...')
+#2 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php on line 7
+[05-Jan-2026 20:56:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'aioaomjk_elinktech'@'localhost' to database 'db_kori_agung' in /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php:7
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php(7): mysqli_connect()
+#1 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php(3): include('/home/aioaomjk/...')
+#2 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/config/database.php on line 7
+[06-Jan-2026 00:55:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'price' in 'INSERT INTO' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php:67
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php(67): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php on line 67
+[06-Jan-2026 00:59:04 UTC] PHP Parse error:  syntax error, unexpected token ":" in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php on line 246
+[06-Jan-2026 00:59:06 UTC] PHP Parse error:  syntax error, unexpected token ":" in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php on line 246
+[06-Jan-2026 00:59:11 UTC] PHP Parse error:  syntax error, unexpected token ":" in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php on line 246
+[06-Jan-2026 01:09:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'price' in 'INSERT INTO' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php:70
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php(70): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php on line 70
+[06-Jan-2026 01:20:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'price' in 'INSERT INTO' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php:82
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php(82): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php on line 82
+[06-Jan-2026 01:20:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'price' in 'INSERT INTO' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php:82
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php(82): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/produk.php on line 82
+[06-Jan-2026 05:59:32 UTC] PHP Warning:  Undefined variable $conn in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php on line 21
+[06-Jan-2026 05:59:32 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php:21
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php(21): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php on line 21
+[06-Jan-2026 05:59:39 UTC] PHP Warning:  Undefined variable $conn in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php on line 21
+[06-Jan-2026 05:59:39 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php:21
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php(21): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/index.php on line 21
+[08-Jan-2026 14:06:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:157
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(157): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 157
+[08-Jan-2026 14:06:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:157
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(157): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 157
+[08-Jan-2026 14:07:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:157
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(157): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 157
+[08-Jan-2026 14:07:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:157
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(157): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 157
+[08-Jan-2026 14:07:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:157
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(157): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 157
+[08-Jan-2026 14:07:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:157
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(157): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 157
+[08-Jan-2026 14:18:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:150
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(150): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 150
+[08-Jan-2026 14:18:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:150
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(150): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 150
+[08-Jan-2026 14:28:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:150
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(150): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 150
+[08-Jan-2026 14:29:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'ORDER BY' in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php:150
+Stack trace:
+#0 /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php(150): mysqli_query()
+#1 {main}
+  thrown in /home/aioaomjk/pt-kori-agung.elinktech.id/admin/dashboard.php on line 150
+[08-Jan-2026 22:18:42 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:18:45 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:18:48 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:18:49 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:18:50 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:19:03 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:19:06 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:19:49 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:19:50 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:19:53 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:19:54 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:19:59 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:20:00 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:20:32 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:20:33 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:21:45 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:21:46 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:21:50 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
+[08-Jan-2026 22:21:50 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/aioaomjk/pt-kori-agung.elinktech.id/config/license.php on line 5
